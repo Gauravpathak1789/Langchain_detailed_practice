@@ -30,3 +30,20 @@ scikit-learn
 
 #graphics
 grandalf
+
+#langchain community (not maintained by langchain now )
+langchain-community
+
+#langchain docling
+langchain-docling
+
+#langchain experimental
+langchain_experimental
+
+#chromadb
+langchain-chroma
+
+#wikipedia
+wikipedia
+#faiss 
+faiss-cpu
